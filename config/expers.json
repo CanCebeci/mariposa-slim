@@ -8,7 +8,7 @@
         "keep_mutants": false,
         "num_mutants": 33,
         "exp_timeout": 60,
-        "num_procs": 31
+        "num_procs": 60
     },
     "filter": {
         "num_mutants": 3
