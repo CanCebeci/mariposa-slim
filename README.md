@@ -1,3 +1,7 @@
+This repository is a slimmed-down version of Mariposa (https://github.com/secure-foundations/mariposa) intended for CI use.
+
+You can find the original README below.
+
 # Mariposa
 
 Mariposa is a tool for testing and quantifying SMT-based proof stability.  Given an SMT query and a solver, Mariposa:
