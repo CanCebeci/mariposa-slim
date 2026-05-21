@@ -1,0 +1,38 @@
+{
+    "z3_4_8_5": {
+        "path": "bin/z3-4.8.5",
+        "date": "2023/05/12"
+    },
+    "z3_4_12_2": {
+        "path": "bin/z3-4.12.2",
+        "date": "2023/05/12"
+    },
+    "z3_4_12_2_arm_osx": {
+        "path": "bin/z3-4.12.2_arm_osx",
+        "date": "2023/05/12"
+    },
+    "z3_4_12_2_osx": {
+        "path": "bin/z3-4.12.2_osx",
+        "date": "2023/05/12"
+    },
+    "z3_4_12_5": {
+        "path": "bin/z3-4.12.5",
+        "date": "2024/01/21"
+    },
+    "z3_4_13_0": {
+        "path": "bin/z3-4.13.0",
+        "date": "2024/03/08"
+    },
+    "cvc5_1_1_1": {
+        "path": "bin/cvc5-1.1.1",
+        "date": "2024/01/25"
+    },
+    "z3_local": {
+        "path": "/home/t-cancebeci/branch-isolation-debugging/z3/build/z3",
+        "date": "2024/01/25"
+    },
+    "z3_baseline": {
+        "path": "/home/t-cancebeci/z3-baseline/build/z3",
+        "date": "2024/01/25"
+    }
+}

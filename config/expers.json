@@ -1,0 +1,97 @@
+{
+    "default": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed"
+        ],
+        "keep_mutants": false,
+        "num_mutants": 33,
+        "exp_timeout": 60,
+        "num_procs": 31
+    },
+    "filter": {
+        "num_mutants": 3
+    },
+    "filter_quick": {
+        "num_mutants": 3,
+        "exp_timeout": 10
+    },
+    "quake": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed",
+            "quake"
+        ]
+    },
+    "verus": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed",
+            "quake"
+        ],
+        "num_procs": 6,
+        "exp_timeout": 5
+    },
+    "verus_ext": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed",
+            "quake"
+        ],
+        "num_mutants": 60,
+        "exp_timeout": 10
+    },
+    "verus_quick": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed"
+        ],
+        "num_procs": 7,
+        "num_mutants": 60,
+        "exp_timeout": 10
+    },
+    "verus_verify": {
+        "num_mutants": 0,
+        "num_procs": 4,
+        "exp_timeout": 10
+    },
+    "verify": {
+        "num_mutants": 0,
+        "num_procs": 4
+    },
+    "debug": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed"
+        ],
+        "keep_mutants": false,
+        "num_mutants": 5,
+        "exp_timeout": 60,
+        "num_procs": 7
+    },
+    "trace": {
+        "mutations": [
+            "shuffle",
+            "reseed"
+        ],
+        "keep_mutants": true,
+        "num_mutants": 30,
+        "exp_timeout": 5,
+        "num_procs": 5
+    },
+    "compose": {
+        "mutations": [
+            "compose"
+        ],
+        "keep_mutants": false,
+        "num_mutants": 30,
+        "exp_timeout": 5,
+        "num_procs": 5
+    }
+}
