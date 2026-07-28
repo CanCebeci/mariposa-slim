@@ -10,6 +10,17 @@
         "exp_timeout": 60,
         "num_procs": 60
     },
+     "5sec": {
+        "mutations": [
+            "shuffle",
+            "rename",
+            "reseed"
+        ],
+        "keep_mutants": false,
+        "num_mutants": 33,
+        "exp_timeout": 5,
+        "num_procs": 100
+    },
     "200sec": {
         "mutations": [
             "shuffle",
